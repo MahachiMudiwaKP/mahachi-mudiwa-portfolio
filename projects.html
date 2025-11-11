@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Mahachi Enterprise Projects - Marketing Genius and Coding Excellency Agency" />
+        <meta name="author" content="" />
+        <title>Our Projects - Mahachi Enterprise</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Custom Google font-->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
+        <!-- Bootstrap icons-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
+        <style>
+            :root {
+                --primary: #4361ee;
+                --secondary: #3a0ca3;
+                --accent: #4cc9f0;
+                --light: #f8f9fa;
+                --dark: #212529;
+                --gradient-start: #667eea;
+                --gradient-end: #764ba2;
+            }
+            
+            body {
+                font-family: 'Plus Jakarta Sans', sans-serif;
+                background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+                color: var(--dark);
+                min-height: 100vh;
+            }
+            
+            .navbar-brand {
+                font-weight: 800;
+                background: linear-gradient(45deg, var(--primary), var(--secondary));
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+            
+            .text-gradient {
+                background: linear-gradient(45deg, var(--primary), var(--secondary));
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                font-weight: 700;
+            }
+            
+            .bg-gradient-primary-to-secondary {
+                background: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%) !important;
+            }
+            
+            .btn-primary {
+                background: linear-gradient(45deg, var(--primary), var(--secondary));
+                border: none;
+                transition: all 0.3s ease;
+            }
+            
+            .btn-primary:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            }
+            
+            .project-card {
+                transition: all 0.3s ease;
+                cursor: pointer;
+            }
+            
+            .project-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+            }
+            
+            .project-detail {
+                display: none;
+                padding: 4rem 0;
+                background: white;
+            }
+            
+            .project-detail.active {
+                display: block;
+            }
+            
+            .back-button {
+                background: none;
+                border: none;
+                color: var(--primary);
+                font-weight: 600;
+                margin-bottom: 2rem;
+                cursor: pointer;
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+            }
+            
+            .back-button:hover {
+                color: var(--secondary);
+            }
+            
+            .feature-list {
+                list-style: none;
+                padding: 0;
+            }
+            
+            .feature-list li {
+                padding: 10px 0;
+                border-bottom: 1px solid #f1f1f1;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+            
+            .feature-list li:last-child {
+                border-bottom: none;
+            }
+            
+            .feature-icon {
+                color: var(--primary);
+            }
+            
+            .tech-badge {
+                display: inline-block;
+                background: #f1f1f1;
+                padding: 5px 15px;
+                border-radius: 50px;
+                font-size: 0.8rem;
+                margin-right: 10px;
+                margin-bottom: 10px;
+            }
+            
+            .stats-box {
+                background: var(--light);
+                border-radius: 10px;
+                padding: 1.5rem;
+                text-align: center;
+                margin-bottom: 1.5rem;
+            }
+            
+            .stat-number {
+                font-size: 2.5rem;
+                font-weight: 700;
+                color: var(--primary);
+                margin-bottom: 0;
+            }
+            
+            .stat-label {
+                font-size: 0.9rem;
+                color: #6c757d;
+            }
+        </style>
+    </head>
+    <body class="d-flex flex-column h-100 bg-light">
+        <main class="flex-shrink-0">
+            <!-- Navigation-->
+            <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+                <div class="container px-5">
+                    <a class="navbar-brand" href="index.html"><span class="fw-bolder">Marketing With Mahachi Enterprise</span></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                            <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            
+            <!-- Projects Overview Section -->
+            <section class="py-5" id="projects-overview">
+                <div class="container px-5 mb-5">
+                    <div class="text-center mb-5">
+                        <h1 class="display-5 fw-bolder mb-0"><span class="text-gradient d-inline">Projects</span></h1>
+                        <p class="lead mt-3">Click on any project to explore detailed information</p>
+                    </div>
+                    <div class="row gx-5 justify-content-center">
+                        <div class="col-lg-11 col-xl-9 col-xxl-8">
+                            <!-- Project Card 1 - Marketing Genius -->
+                            <div class="card overflow-hidden shadow rounded-4 border-0 mb-5 project-card" data-project="marketing-genius">
+                                <div class="card-body p-0">
+                                    <div class="d-flex align-items-center">
+                                        <div class="p-5">
+                                            <h2 class="fw-bolder">Marketing Genius</h2>
+                                            <p>Transform your brand with cutting-edge marketing strategies that drive results and maximize ROI through data-driven campaigns and innovative approaches.</p>
+                                            <div class="mt-4">
+                                                <span class="badge bg-primary me-2">Digital Marketing</span>
+                                                <span class="badge bg-secondary me-2">Analytics</span>
+                                                <span class="badge bg-success">Strategy</span>
+                                            </div>
+                                        </div>
+                                        <img class="img-fluid" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=400&q=80" alt="Marketing Genius - Digital Marketing Analytics" />
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Project Card 2 - Coding Excellency Agency -->
+                            <div class="card overflow-hidden shadow rounded-4 border-0 project-card" data-project="coding-excellency">
+                                <div class="card-body p-0">
+                                    <div class="d-flex align-items-center">
+                                        <div class="p-5">
+                                            <h2 class="fw-bolder">Coding Excellency Agency</h2>
+                                            <p>Premium coding education and development services. We specialize in creating robust, scalable solutions while teaching the next generation of developers.</p>
+                                            <div class="mt-4">
+                                                <span class="badge bg-primary me-2">Web Development</span>
+                                                <span class="badge bg-secondary me-2">Education</span>
+                                                <span class="badge bg-success">Consulting</span>
+                                            </div>
+                                        </div>
+                                        <img class="img-fluid" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=400&q=80" alt="Coding Excellency Agency - Software Development" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Marketing Genius Project Detail -->
+            <section class="project-detail" id="marketing-genius-detail">
+                <div class="container px-5">
+                    <button class="back-button" onclick="showProjectOverview()">
+                        <i class="bi bi-arrow-left"></i> Back to Projects
+                    </button>
+                    
+                    <div class="row gx-5">
+                        <div class="col-lg-8">
+                            <span class="badge bg-primary mb-3">Digital Marketing</span>
+                            <h1 class="display-5 fw-bolder mb-4">Marketing Genius</h1>
+                            <p class="lead mb-4">A comprehensive digital marketing platform that helps businesses optimize their marketing efforts through data-driven insights and automation.</p>
+                            
+                            <div class="mb-5">
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&h=500&q=80" alt="Marketing Genius Dashboard" class="img-fluid rounded-3 shadow">
+                            </div>
+                            
+                            <h3 class="fw-bolder mb-3">Project Overview</h3>
+                            <p class="mb-4">Marketing Genius was developed to address the growing need for integrated marketing solutions that provide real-time analytics, campaign management, and customer engagement tools in a single platform. The project involved creating a responsive web application with a focus on user experience and data visualization.</p>
+                            
+                            <h3 class="fw-bolder mb-3">Key Features</h3>
+                            <ul class="feature-list mb-4">
+                                <li><i class="bi bi-graph-up feature-icon"></i> Real-time analytics and performance tracking</li>
+                                <li><i class="bi bi-envelope feature-icon"></i> Automated email marketing campaigns</li>
+                                <li><i class="bi bi-people feature-icon"></i> Customer segmentation and targeting</li>
+                                <li><i class="bi bi-bar-chart feature-icon"></i> ROI calculation and reporting</li>
+                                <li><i class="bi bi-share feature-icon"></i> Social media integration and scheduling</li>
+                                <li><i class="bi bi-gear feature-icon"></i> Customizable marketing automation workflows</li>
+                            </ul>
+                            
+                            <h3 class="fw-bolder mb-3">Technologies Used</h3>
+                            <div class="mb-4">
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">Node.js</span>
+                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">Express</span>
+                                <span class="tech-badge">Chart.js</span>
+                                <span class="tech-badge">SendGrid API</span>
+                                <span class="tech-badge">Social Media APIs</span>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4">
+                            <div class="card shadow border-0 rounded-3 p-4">
+                                <h3 class="fw-bolder mb-3">Project Details</h3>
+                                <div class="mb-4">
+                                    <h5 class="fw-bold">Client</h5>
+                                    <p>Various SMEs and Marketing Agencies</p>
+                                </div>
+                                
+                                <div class="mb-4">
+                                    <h5 class="fw-bold">Timeline</h5>
+                                    <p>4 months (March - June 2023)</p>
+                                </div>
+                                
+                                <div class="mb-4">
+                                    <h5 class="fw-bold">Team Size</h5>
+                                    <p>5 members (2 developers, 1 designer, 1 marketer, 1 project manager)</p>
+                                </div>
+                                
+                                <div class="row mb-4">
+                                    <div class="col-6">
+                                        <div class="stats-box">
+                                            <p class="stat-number">45%</p>
+                                            <p class="stat-label">Increase in Engagement</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="stats-box">
+                                            <p class="stat-number">30%</p>
+                                            <p class="stat-label">Cost Reduction</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="d-grid gap-2">
+                                    <a href="#" class="btn btn-primary">View Live Project</a>
+                                    <a href="#" class="btn btn-outline-dark">Download Case Study</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Coding Excellency Agency Project Detail -->
+            <section class="project-detail" id="coding-excellency-detail">
+                <div class="container px-5">
+                    <button class="back-button" onclick="showProjectOverview()">
+                        <i class="bi bi-arrow-left"></i> Back to Projects
+                    </button>
+                    
+                    <div class="row gx-5">
+                        <div class="col-lg-8">
+                            <span class="badge bg-primary mb-3">Development & Education</span>
+                            <h1 class="display-5 fw-bolder mb-4">Coding Excellency Agency</h1>
+                            <p class="lead mb-4">A comprehensive platform that combines coding education with real-world project experience, creating the next generation of software developers.</p>
+                            
+                            <div class="mb-5">
+                                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&h=500&q=80" alt="Coding Excellency Platform" class="img-fluid rounded-3 shadow">
+                            </div>
+                            
+                            <h3 class="fw-bolder mb-3">Project Overview</h3>
+                            <p class="mb-4">Coding Excellency Agency was created to bridge the gap between theoretical coding knowledge and practical development skills. The platform offers interactive coding lessons, project-based learning, and mentorship programs to help aspiring developers build market-ready skills.</p>
+                            
+                            <h3 class="fw-bolder mb-3">Key Features</h3>
+                            <ul class="feature-list mb-4">
+                                <li><i class="bi bi-code-slash feature-icon"></i> Interactive coding environment with real-time feedback</li>
+                                <li><i class="bi bi-laptop feature-icon"></i> Project-based curriculum with real-world scenarios</li>
+                                <li><i class="bi bi-person-check feature-icon"></i> 1-on-1 mentorship and code reviews</li>
+                                <li><i class="bi bi-trophy feature-icon"></i> Skill assessment and certification</li>
+                                <li><i class="bi bi-briefcase feature-icon"></i> Job placement assistance and portfolio building</li>
+                                <li><i class="bi bi-people feature-icon"></i> Community forums and peer learning</li>
+                            </ul>
+                            
+                            <h3 class="fw-bolder mb-3">Technologies Used</h3>
+                            <div class="mb-4">
+                                <span class="tech-badge">Vue.js</span>
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Django</span>
+                                <span class="tech-badge">PostgreSQL</span>
+                                <span class="tech-badge">Docker</span>
+                                <span class="tech-badge">AWS</span>
+                                <span class="tech-badge">CodeMirror</span>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4">
+                            <div class="card shadow border-0 rounded-3 p-4">
+                                <h3 class="fw-bolder mb-3">Project Details</h3>
+                                <div class="mb-4">
+                                    <h5 class="fw-bold">Client</h5>
+                                    <p>Aspiring Developers & Tech Companies</p>
+                                </div>
+                                
+                                <div class="mb-4">
+                                    <h5 class="fw-bold">Timeline</h5>
+                                    <p>6 months (February - August 2023)</p>
+                                </div>
+                                
+                                <div class="mb-4">
+                                    <h5 class="fw-bold">Team Size</h5>
+                                    <p>8 members (4 developers, 2 educators, 1 designer, 1 project manager)</p>
+                                </div>
+                                
+                                <div class="row mb-4">
+                                    <div class="col-6">
+                                        <div class="stats-box">
+                                            <p class="stat-number">500+</p>
+                                            <p class="stat-label">Students Enrolled</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="stats-box">
+                                            <p class="stat-number">85%</p>
+                                            <p class="stat-label">Completion Rate</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="d-grid gap-2">
+                                    <a href="#" class="btn btn-primary">Visit Learning Platform</a>
+                                    <a href="#" class="btn btn-outline-dark">Download Curriculum</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Call to action section-->
+            <section class="py-5 bg-gradient-primary-to-secondary text-white">
+                <div class="container px-5 my-5">
+                    <div class="text-center">
+                        <h2 class="display-4 fw-bolder mb-4">Let's build something together that will outlast us and more generations</h2>
+                        <a class="btn btn-outline-light btn-lg px-5 py-3 fs-6 fw-bolder" href="contact.html">Contact me</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- Footer-->
+        <footer class="bg-white py-4 mt-auto">
+            <div class="container px-5">
+                <div class="row align-items-center justify-content-between flex-column flex-sm-row">
+                    <div class="col-auto"><div class="small m-0">Copyright &copy; Mahachi Enterprise 2023</div></div>
+                    <div class="col-auto">
+                        <a class="small" href="#!">Privacy</a>
+                        <span class="mx-1">&middot;</span>
+                        <a class="small" href="#!">Terms</a>
+                        <span class="mx-1">&middot;</span>
+                        <a class="small" href="#!">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        
+        <!-- Project Navigation Script -->
+        <script>
+            // Function to show project details
+            function showProjectDetails(projectId) {
+                // Hide projects overview
+                document.getElementById('projects-overview').style.display = 'none';
+                
+                // Hide all project detail sections
+                document.querySelectorAll('.project-detail').forEach(section => {
+                    section.classList.remove('active');
+                });
+                
+                // Show the selected project detail
+                document.getElementById(projectId + '-detail').classList.add('active');
+                
+                // Scroll to top of the page
+                window.scrollTo(0, 0);
+            }
+            
+            // Function to show project overview
+            function showProjectOverview() {
+                // Show projects overview
+                document.getElementById('projects-overview').style.display = 'block';
+                
+                // Hide all project detail sections
+                document.querySelectorAll('.project-detail').forEach(section => {
+                    section.classList.remove('active');
+                });
+                
+                // Scroll to top of the page
+                window.scrollTo(0, 0);
+            }
+            
+            // Add click event listeners to project cards
+            document.addEventListener('DOMContentLoaded', function() {
+                const projectCards = document.querySelectorAll('.project-card');
+                
+                projectCards.forEach(card => {
+                    card.addEventListener('click', function() {
+                        const projectId = this.getAttribute('data-project');
+                        showProjectDetails(projectId);
+                    });
+                });
+            });
+        </script>
+    </body>
+</html>
